@@ -1,0 +1,24 @@
+{
+  "name": "oms-online-music-store",
+  "version": "1.0.0",
+  "description": "Notebox (Online Music Store, OMS) - mini-project prototype: Node.js/Express REST API, MySQL, vanilla HTML/CSS/JS front end",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "db:setup": "node db/setup.js",
+    "assets": "python3 tools/make_assets.py",
+    "test": "node --test tests/api.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.9.7"
+  }
+}

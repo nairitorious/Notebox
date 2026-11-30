@@ -1,0 +1,28 @@
+{
+  "albums": [
+    {"key": "neon-harbour", "title": "Neon Harbour", "artist": "Violet Static", "genre": "Electronic", "price": 149, "palette": ["#1b1464", "#ff4fa3", "#3df5ff"]},
+    {"key": "marigold-lane", "title": "Marigold Lane", "artist": "Tanvi Rao", "genre": "Lo-fi", "price": 129, "palette": ["#f6b93b", "#e55039", "#4a69bd"]},
+    {"key": "brass-and-rain", "title": "Brass & Rain", "artist": "Jonas Okafor Quartet", "genre": "Jazz", "price": 169, "palette": ["#0c2d48", "#2e8bc0", "#f4d35e"]}
+  ],
+  "songs": [
+    {"title": "Night Ferry", "artist": "Violet Static", "genre": "Electronic", "price": 39, "album": "neon-harbour", "style": "electronic", "bpm": 118, "root": 45, "seed": 11},
+    {"title": "Glass Skyline", "artist": "Violet Static", "genre": "Electronic", "price": 39, "album": "neon-harbour", "style": "electronic", "bpm": 124, "root": 47, "seed": 12},
+    {"title": "Tidal Circuit", "artist": "Violet Static", "genre": "Electronic", "price": 39, "album": "neon-harbour", "style": "electronic", "bpm": 128, "root": 43, "seed": 13},
+    {"title": "Last Train to Dawn", "artist": "Violet Static", "genre": "Electronic", "price": 39, "album": "neon-harbour", "style": "electronic", "bpm": 112, "root": 40, "seed": 14},
+
+    {"title": "Rooftop Chai", "artist": "Tanvi Rao", "genre": "Lo-fi", "price": 35, "album": "marigold-lane", "style": "lofi", "bpm": 76, "root": 48, "seed": 21},
+    {"title": "Monsoon Window", "artist": "Tanvi Rao", "genre": "Lo-fi", "price": 35, "album": "marigold-lane", "style": "lofi", "bpm": 70, "root": 50, "seed": 22},
+    {"title": "Sunday Cassette", "artist": "Tanvi Rao", "genre": "Lo-fi", "price": 35, "album": "marigold-lane", "style": "lofi", "bpm": 82, "root": 45, "seed": 23},
+
+    {"title": "Blue Hour Walk", "artist": "Jonas Okafor Quartet", "genre": "Jazz", "price": 45, "album": "brass-and-rain", "style": "jazz", "bpm": 108, "root": 50, "seed": 31},
+    {"title": "Rain on the Trumpet", "artist": "Jonas Okafor Quartet", "genre": "Jazz", "price": 45, "album": "brass-and-rain", "style": "jazz", "bpm": 96, "root": 53, "seed": 32},
+    {"title": "Late Bus Home", "artist": "Jonas Okafor Quartet", "genre": "Jazz", "price": 45, "album": "brass-and-rain", "style": "jazz", "bpm": 120, "root": 48, "seed": 33},
+
+    {"title": "Highway Static", "artist": "The Quiet Engines", "genre": "Rock", "price": 49, "album": null, "style": "rock", "bpm": 136, "root": 40, "seed": 41, "palette": ["#111827", "#ef4444", "#fbbf24"]},
+    {"title": "Burnt Matches", "artist": "The Quiet Engines", "genre": "Rock", "price": 49, "album": null, "style": "rock", "bpm": 142, "root": 43, "seed": 42, "palette": ["#3b0764", "#f97316", "#fde68a"]},
+    {"title": "Paper Planes at Noon", "artist": "Aarav and the Lanterns", "genre": "Pop", "price": 39, "album": null, "style": "pop", "bpm": 112, "root": 48, "seed": 51, "palette": ["#ffd166", "#ef476f", "#06d6a0"]},
+    {"title": "Sugar Orbit", "artist": "Mira Sol", "genre": "Pop", "price": 39, "album": null, "style": "pop", "bpm": 120, "root": 50, "seed": 52, "palette": ["#7209b7", "#f72585", "#4cc9f0"]},
+    {"title": "Moonlight Sketch in D", "artist": "Elena Voss", "genre": "Classical", "price": 29, "album": null, "style": "classical", "bpm": 66, "root": 50, "seed": 61, "palette": ["#0b132b", "#5bc0be", "#f5f5f5"]},
+    {"title": "Nocturne in Fog", "artist": "Elena Voss", "genre": "Classical", "price": 29, "album": null, "style": "classical", "bpm": 60, "root": 45, "seed": 62, "palette": ["#2b2d42", "#8d99ae", "#edf2f4"]}
+  ]
+}
