@@ -6,6 +6,7 @@
   "scripts": {
     "start": "node server/index.js",
     "db:setup": "node db/setup.js",
+    "db:init": "node db/init.js",
     "assets": "python3 tools/make_assets.py",
     "test": "node --test tests/api.test.js"
   },
